@@ -10,7 +10,7 @@
 #define chunk 100    // Tamaño del bloque para cada hilo
 #define mostrar 33   // Elementos a imprimir para comprobación
 
-// Prototipo de la función (Requerido)
+// Prototipo de la función 
 void imprimeArreglo(float* d);
 
 int main() {
@@ -34,7 +34,6 @@ int main() {
         c[i] = a[i] + b[i];
     }
 
-    // Impresión de resultados (Paso 4 de tu guía)
     std::cout << "Arreglo A (primeros " << mostrar << " elementos):\n";
     imprimeArreglo(a);
     std::cout << "Arreglo B (primeros " << mostrar << " elementos):\n";
